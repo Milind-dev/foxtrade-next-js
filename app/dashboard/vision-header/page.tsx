@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 
 type Tab = {
   id: number;
@@ -7,7 +7,9 @@ type Tab = {
 };
 type Props = {
   tabscoin: Tab[];
-  foxtradeicons: any;
+  // foxtradeicons: any;
+  foxtradeicons: StaticImageData | string;
+
   handleEnter: (index: number) => void;
   handleLeave: () => void;
   isopen: number | null;
